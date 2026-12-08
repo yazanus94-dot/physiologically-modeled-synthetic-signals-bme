@@ -18,9 +18,13 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+      - name: Run standardized ECG/PPG benchmark tests
+        run: pytest -q tests
+      - name: Run the ECG/PPG evaluator
+        run: python evaluator/evaluate.py
       - name: Run project test suites
         run: pytest -q project-1-ecg-arrhythmia/tests project-2-ecg-denoising/tests project-3-ppg-hrv/tests benchmark-tasks/mitbih_nstdb_denoising_benchmark/tests
-      - name: Lint new code (benchmark-tasks + versions.py)
+      - name: Lint new code (src, evaluator, reference_solution, tests)
         run: |
           python -m pip install --quiet ruff==0.17.5
-          python -m ruff check versions.py benchmark-tasks/
+          python -m ruff check src/ evaluator/ reference_solution/ tests/

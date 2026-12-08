@@ -1,0 +1,109 @@
+{
+  "thresholds": {
+    "clean": {
+      "hr_mae_bpm": 5.0,
+      "f1": 0.9
+    },
+    "20.0": {
+      "hr_mae_bpm": 5.0,
+      "f1": 0.9
+    },
+    "10.0": {
+      "hr_mae_bpm": 8.0,
+      "f1": 0.85
+    },
+    "0.0": {
+      "hr_mae_bpm": 15.0,
+      "f1": 0.7
+    }
+  },
+  "summary": {
+    "ecg": [
+      {
+        "snr_db": null,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.12583049893631254,
+        "hr_rmse_bpm": 0.15839680181247875,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "runtime_s": 0.05677090000244789
+      },
+      {
+        "snr_db": 20.0,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.06121650218262005,
+        "hr_rmse_bpm": 0.09045538403394122,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "runtime_s": 0.03898000001208857
+      },
+      {
+        "snr_db": 10.0,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.14516450652983792,
+        "hr_rmse_bpm": 0.17062744750354747,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "runtime_s": 0.03442240000003949
+      },
+      {
+        "snr_db": 0.0,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.0997785643040487,
+        "hr_rmse_bpm": 0.10662613018229232,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "runtime_s": 0.03383800003211945
+      }
+    ],
+    "ppg": [
+      {
+        "snr_db": null,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.08386568007717585,
+        "hr_rmse_bpm": 0.09173975092121908,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "runtime_s": 0.018251299974508584
+      },
+      {
+        "snr_db": 20.0,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.12680270705849636,
+        "hr_rmse_bpm": 0.1821228745532371,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "runtime_s": 0.016280900017591193
+      },
+      {
+        "snr_db": 10.0,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.21535902924083244,
+        "hr_rmse_bpm": 0.26292763010780773,
+        "precision": 0.9861872146118721,
+        "recall": 1.0,
+        "f1": 0.993026418026418,
+        "runtime_s": 0.016565999947488308
+      },
+      {
+        "snr_db": 0.0,
+        "n_signals": 5,
+        "hr_mae_bpm": 0.7177524295751965,
+        "hr_rmse_bpm": 0.7532780829820463,
+        "precision": 0.9133001998001997,
+        "recall": 1.0,
+        "f1": 0.9545696210919369,
+        "runtime_s": 0.0290942000283394
+      }
+    ]
+  },
+  "total_runtime_s": 0.24420370001462288,
+  "failures": [],
+  "passed": true
+}
