@@ -10,7 +10,7 @@ _SRC = _REPO_ROOT / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
-from physio_benchmark import (  # noqa: E402
+from physio_benchmark import (
     detect_peaks,
     estimate_heart_rate,
     preprocess,
@@ -20,10 +20,10 @@ from physio_benchmark import (  # noqa: E402
 )
 
 __all__ = [
-    "preprocess",
     "detect_peaks",
     "estimate_heart_rate",
-    "signal_quality",
+    "preprocess",
     "process_record",
     "run_benchmark",
+    "signal_quality",
 ]

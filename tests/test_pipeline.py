@@ -1,7 +1,6 @@
 import numpy as np
 
 from physio_benchmark.pipeline import run_benchmark
-from physio_benchmark.signal_generation import generate_ecg, generate_ppg
 
 
 def test_run_benchmark_structure():

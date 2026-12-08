@@ -2,7 +2,12 @@ import numpy as np
 import pytest
 
 from physio_benchmark.detection import detect_peaks, estimate_heart_rate
-from physio_benchmark.evaluation import hr_errors, match_events, precision_recall_f1, snr_db
+from physio_benchmark.evaluation import (
+    hr_errors,
+    match_events,
+    precision_recall_f1,
+    snr_db,
+)
 from physio_benchmark.preprocessing import preprocess
 from physio_benchmark.signal_generation import generate_ecg, generate_ppg
 

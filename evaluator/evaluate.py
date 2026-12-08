@@ -14,7 +14,7 @@ _SRC = _REPO_ROOT / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
-from physio_benchmark import run_benchmark  # noqa: E402
+from physio_benchmark import run_benchmark
 
 THRESHOLDS = {
     None: {"hr_mae_bpm": 5.0, "f1": 0.90},
@@ -56,7 +56,7 @@ def main() -> int:
     out = _REPO_ROOT / "reports"
     out.mkdir(exist_ok=True)
     (out / "evaluation.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-    md = ["# ECG/PPG Benchmark Results", "", *lines, f"", f"Total runtime: {total_runtime:.3f} s", ""]
+    md = ["# ECG/PPG Benchmark Results", "", *lines, "", f"Total runtime: {total_runtime:.3f} s", ""]
     (out / "evaluation.md").write_text("\n".join(md), encoding="utf-8")
     if failures:
         print("\nFAILURES:")

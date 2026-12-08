@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import numpy as np
-from scipy.signal import butter, iirnotch, sosfiltfilt, filtfilt
+from scipy.signal import butter, filtfilt, iirnotch, sosfiltfilt
 
 
 def bandpass(signal: np.ndarray, fs: int, low: float, high: float, order: int = 4) -> np.ndarray:
